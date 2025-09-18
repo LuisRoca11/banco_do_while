@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "banco_do_while/1.0.0": {
+        "runtime": {
+          "banco_do_while.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "banco_do_while/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
